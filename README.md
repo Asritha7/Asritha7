@@ -8,6 +8,17 @@ I enjoy building systems where correctness matters: **durable state, safe concur
 
 ## Featured engineering work
 
+### [MedEquiFlow: Verifiable Medicine Redistribution](https://github.com/Asritha7/medequiflow)
+
+**Python · FastAPI · OR-Tools · React · Docker**
+
+An independent decision-support prototype that forecasts shortages, proposes transfers, and uses a separate verifier to replay what each decision does to donors and recipients.
+
+- In held-out synthetic scenarios, the full policy reduced unmet demand by **47.04%** versus no transfer. The expiry target was missed, and some transfers harmed donors. These are simulation results, not clinical outcomes.
+- Built for the GeeksforGeeks × OpenAI Build with Codex challenge. The source release includes the Codex Evidence Pack and supporting evidence.
+
+**[Runnable v1.0.0 release and evidence](https://github.com/Asritha7/medequiflow/releases/tag/v1.0.0)**
+
 ### 🌐 [Engineering Portfolio — asritha.dev](https://asritha.dev)
 
 **React 19 · TanStack Start · TypeScript · Tailwind CSS · Cloudflare Workers**
